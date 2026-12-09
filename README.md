@@ -6,9 +6,9 @@ The idea started during my internship in 2022: could a small, cheap model watch 
 
 ## Demo
 
-[![Patient action recognition demo](results/demo/patient_action_demo.gif)](results/demo/patient_action_demo.mp4)
+[![Patient action recognition demo](results/demo/patient_action_demo.gif)](https://github.com/Tanu-0225/Abnormal-Human-Action-Recognition_/raw/refs/heads/main/results/demo/patient_action_demo.mp4)
 
-[Watch or download the full-resolution video](results/demo/patient_action_demo.mp4).
+[Watch or download the full-resolution video](https://github.com/Tanu-0225/Abnormal-Human-Action-Recognition_/raw/refs/heads/main/results/demo/patient_action_demo.mp4).
 
 A 20-second recording of chest pain, cough, headache and stomachache with predictions from the retrained original MobileNetV2 model. These are excerpts from the private source dataset, rather than an evaluation on unseen videos.
 
